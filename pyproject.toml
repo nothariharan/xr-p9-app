@@ -1,0 +1,7 @@
+[project]
+name = "xrp9app"
+version = "1.0.0"
+dependencies = [
+    "p9a @ git+https://github.com/nothariharan/xr-p9-a",
+    "p9b @ git+https://github.com/nothariharan/xr-p9-b",
+]
